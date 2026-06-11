@@ -1,0 +1,9 @@
+Cantidad de muestras: 3911
+Media VV: 8.68126  Max VV: 13.1  Min VV: 4.6
+Media V: 246.76  Max V: 318.2  Min V: 28.1
+Media I: 1.90097  Max I: 4.8  Min I: 0
+Media P: 472.779  Max P: 1431.9  Min P: 0
+Energia (kWh): 0.513622
+Dinero equivalente: 2.53462
+Correlacion VV-P: 0.775778
+Cortes (P < 10): 68
